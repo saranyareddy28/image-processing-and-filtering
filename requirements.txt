@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+imageio>=2.31
+pillow>=9.1
+jupyterlab
